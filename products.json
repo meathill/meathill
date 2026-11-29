@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedOn": "2026-10-30",
+  "updatedOn": "2026-11-29",
   "directory": {
     "url": "https://meathill.com/app",
     "fallbackUrl": "https://meathill.github.io/meathill/",
@@ -38,7 +38,7 @@
       {
         "host": "tools.meathill.com",
         "siteId": "evertools",
-        "name": "EverTools",
+        "name": "Meathill Studio Tools",
         "type": "public-product",
         "visibility": "public",
         "brandMode": "full",
@@ -457,7 +457,7 @@
     },
     {
       "id": "evertools",
-      "name": "EverTools",
+      "name": "Meathill Studio Tools",
       "url": "https://tools.meathill.com",
       "summary": "在浏览器本地处理图片、PDF、JSON 和 Markdown，不上传原始文件。",
       "repository": "meathill/evertools",

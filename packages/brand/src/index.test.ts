@@ -32,7 +32,7 @@ describe('品牌目录', () => {
   it('为子站生成母品牌开头的面包屑', () => {
     expect(buildBrandBreadcrumbs('evertools', [{ label: 'PDF 编辑' }])).toEqual([
       { label: 'Meathill Studio', href: 'https://meathill.com' },
-      { label: 'EverTools', href: 'https://tools.meathill.com' },
+      { label: 'Meathill Studio Tools', href: 'https://tools.meathill.com' },
       { label: 'PDF 编辑' },
     ]);
   });

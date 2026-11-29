@@ -5,10 +5,10 @@ import { BrandBreadcrumb, BrandFooter, BrandHeader, BrandSiteSwitcher } from './
 describe('品牌 React 组件', () => {
   it('Header 同时提供母品牌、产品和 Coss UI Popover 站点切换', () => {
     const html = renderToStaticMarkup(
-      <BrandHeader currentSiteId="evertools" productName="EverTools" productUrl="https://tools.meathill.com" />,
+      <BrandHeader currentSiteId="evertools" productName="Meathill Studio Tools" productUrl="https://tools.meathill.com" />,
     );
     expect(html).toContain('Meathill Studio');
-    expect(html).toContain('EverTools');
+    expect(html).toContain('Meathill Studio Tools');
     expect(html.toLowerCase()).toContain('popovertarget="meathill-brand-menu-');
     expect(html).toContain('popover="auto"');
     expect(html).not.toContain('<details');
@@ -34,7 +34,7 @@ describe('品牌 React 组件', () => {
       <BrandBreadcrumb currentSiteId="evertools" items={[{ label: 'PDF 编辑' }]} />,
     );
     expect(html).toContain('Meathill Studio');
-    expect(html).toContain('EverTools');
+    expect(html).toContain('Meathill Studio Tools');
     expect(html).toContain('aria-current="page"');
   });
 });

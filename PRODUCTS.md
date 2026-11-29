@@ -1,6 +1,6 @@
 # 产品 Repo ↔ 网站清单
 
-更新时间：2026-10-30。近期窗口：2026-05-09 至 2026-10-30（90 天）。
+更新时间：2026-11-29。近期窗口：2026-05-09 至 2026-11-29（90 天）。
 
 `products.json` 是单一数据源；本文件由 `pnpm run format` 生成，请勿手动维护表格。
 
@@ -18,7 +18,7 @@
 | [Free AI API](https://freeaiapi.org) | `meathill/free-ai-api`（私有） | 2026-08-06 | 待接入：meathill-products | 账号资格待确认，只读快照<br>`https://meathill.github.io/free-ai-api/` | 200（2026-07-14） |
 | [DYQR](https://dyqr.me) | `meathill/dyqr`（私有） | 2026-08-04 | 待接入：meathill-products | 账号资格待确认，仅降级页<br>`https://meathill.github.io/dyqr/` | 200（2026-07-14） |
 | [MuiRouter](https://muirouter.com) | [meathill/mui-api](https://github.com/meathill/mui-api) | 2026-08-03 | 待接入：meathill-products | 未启用，仅降级页<br>`https://meathill.github.io/mui-api/` | 200（2026-07-14） |
-| [EverTools](https://tools.meathill.com) | [meathill/evertools](https://github.com/meathill/evertools) | 2026-08-01 | 待接入：meathill-products | 未启用，部分静态可用<br>`https://meathill.github.io/evertools/` | 200（2026-07-14） |
+| [Meathill Studio Tools](https://tools.meathill.com) | [meathill/evertools](https://github.com/meathill/evertools) | 2026-08-01 | 待接入：meathill-products | 未启用，部分静态可用<br>`https://meathill.github.io/evertools/` | 200（2026-07-14） |
 | [MuiStory](https://muistory.com) | [meathill/mui-gamebook](https://github.com/meathill/mui-gamebook) | 2026-07-28 | 待接入：meathill-products、muistory-network | 未启用，仅降级页<br>`https://meathill.github.io/mui-gamebook/` | 200（2026-07-14） |
 | [Meathill](https://meathill.com) | [meathill/blog-2026](https://github.com/meathill/blog-2026) | 2026-07-27 | 待接入：meathill-products | 未启用，只读快照<br>`https://meathill.github.io/blog-2026/` | 200（2026-07-14） |
 | [MuiCV](https://muicv.com) | [meathill/muicv](https://github.com/meathill/muicv) | 2026-07-27 | 待接入：meathill-products | 未启用，仅降级页<br>`https://meathill.github.io/muicv/` | 200（2026-07-14） |

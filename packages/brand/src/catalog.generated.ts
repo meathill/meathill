@@ -2,7 +2,7 @@ import type { BrandCatalog } from './types.js';
 
 export const BRAND_CATALOG = {
   "version": 1,
-  "updatedOn": "2026-10-30",
+  "updatedOn": "2026-11-29",
   "directoryUrl": "https://meathill.com/app",
   "fallbackDirectoryUrl": "https://meathill.github.io/meathill/",
   "organization": {
@@ -29,7 +29,7 @@ export const BRAND_CATALOG = {
     {
       "id": "evertools",
       "host": "tools.meathill.com",
-      "name": "EverTools",
+      "name": "Meathill Studio Tools",
       "url": "https://tools.meathill.com",
       "summary": "在浏览器本地处理图片、PDF、JSON 和 Markdown，不上传原始文件。",
       "type": "public-product",
