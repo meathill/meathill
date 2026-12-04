@@ -15,6 +15,7 @@ running into across projects.
 | **project-quote** | "报价", "估价", "工时评估", "给客户报价", "竞品分析报价" |
 | **seo-audit** | "全站 SEO 审计", "SEO 体检", "GSC/Bing 关键词", "Google Trends", "SEO issue", "复查上一轮审计" |
 | **website-operator-qa** | "网站测试用例", "运营/客户视角验收", "manual QA", "操作录像缺陷" |
+| **clarity-behavior-audit** | "巡检", "看回放", "分析用户行为", "找优化点", "看 Clarity", "dead click / rage click 怎么解读" |
 
 Every skill ships as a single `SKILL.md` containing the trigger description in
 its frontmatter and the playbook in its body — no JS, no runtime.
@@ -30,8 +31,8 @@ each skill folder you want into that directory:
 npm install meathill-coding-skills
 mkdir -p ~/.claude/skills
 
-# Link all six
-for s in code-maintenance email-campaign pr-review product-content-audit project-quote seo-audit website-operator-qa; do
+# Link all eight
+for s in code-maintenance clarity-behavior-audit email-campaign pr-review product-content-audit project-quote seo-audit website-operator-qa; do
   ln -sf "$(pwd)/node_modules/meathill-coding-skills/$s" ~/.claude/skills/$s
 done
 ```
@@ -67,6 +68,7 @@ copied them, copy again after updating.
 
 ## What's new
 
+- **1.6.0** — Adds **clarity-behavior-audit**: a Microsoft Clarity-based behavior inspection playbook. Core stance: attribute anomalies before concluding (deploy changes vs traffic mix vs metric semantics), separate self-tests and automated bot/AI-preview traffic first, prefer element-level heatmaps and event timelines over session-level percentages, and emit clear outcomes (actionable item, noise, or watch with criteria). Includes metric interpretation rules (dead clicks, rage clicks including content-site copy selection, SPA quick backs, JS errors, regional CWV and external OAuth baselines, custom Clarity API event funnels), URL contract audits (unreplaced placeholders and lost auth redirect params), a Clarity UI automation cheat sheet (URL filters, batch aria snapshot parsing, virtual-list clicks, Event timeline, AI session insights, stop-loss rules, known pitfalls), and an issue/verification close-the-loop workflow.
 - **1.4.0** — Upgrades **seo-audit** to v2: a local audit config (site/repo map, exclusions, known-intentional settings, known-stale console reports, run history) replaces hardcoded site lists; adds script-driven public checks (PSI/CrUX with API key, sitemap URL sweep, JSON-LD validation, cache headers, hreflang, AI-crawler UA and agent-readiness, Common Crawl backlink floor), Yandex Webmaster and Cloudflare checks, mandatory re-verification of console errors before reporting, cross-source dedup, "changes since last run", and a close-the-loop step that records run history in the local private config and lists suggested skill improvements in the report (changing the skill itself needs separate approval and review). Audits stay read-only; GitHub issues are only drafted unless the user explicitly asks to create or update them.
 - **1.3.4** — Requires customer quotations to retain itemized work packages, estimated hours, module subtotals, and total effort for credibility and change control, while still hiding AI conversion, internal rates, risk reasoning, and unselected pricing tiers.
 - **1.3.3** — Distinguishes customer-visible revision history from internal drafting: quotations may record changes already known to and verifiable by the customer, while internal estimation, restructuring, discarded approaches, and draft evolution stay private.
