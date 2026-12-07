@@ -1,4 +1,4 @@
 interface:
   display_name: "PR Review"
-  short_description: "分类处理 PR review 评论，并指导逐条修复或跳过"
-  default_prompt: "Use $pr-review 帮我整理这些 PR review 评论，分类优先级，并逐条处理需要修复的意见。"
+  short_description: "审 PR（目标达成、回归、测试覆盖、基线）与处理 review 意见双向 playbook"
+  default_prompt: "Use $pr-review 审一下这个 PR：逐条对照目标确认达成情况、检查回归与测试覆盖、给出可合并结论与必须修项；如果是处理收到的 review 评论，则先分类优先级再逐条修改或说明跳过理由。"
