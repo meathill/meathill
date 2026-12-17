@@ -19,6 +19,7 @@ Updated: YYYY-MM-DD
 ## Access notes
 - 哪些后台已在哪个浏览器会话登录（GSC/GA4、Bing、Yandex、Ahrefs、Cloudflare…），用哪个账号。
 - Google 登录可能要求 2FA → 交给用户。
+- Bing Webmaster / Ahrefs 等会话退出时，用哪个 Google 账号做 “Sign in with Google”（只写账号标识，不写密码）。
 - PSI API key：只写环境变量名（如 `PSI_API_KEY`），不写值，不写密钥文件路径。
 - GitHub CLI/MCP 以哪个账号认证。
 
